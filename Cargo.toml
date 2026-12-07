@@ -1,0 +1,42 @@
+[package]
+name = "kylisi-dm"
+version = "0.1.0"
+edition = "2021"
+description = "Wayland-native display manager for Hyprland and niri"
+license = "MIT"
+
+[dependencies]
+# Wayland
+smithay-client-toolkit = "0.19"
+wayland-client = "0.31"
+
+# Graphics
+wgpu = "0.20"
+raw-window-handle = "0.6"
+
+# greetd IPC
+greetd_ipc = { version = "0.10", features = ["sync-codec"] }
+
+# Config
+toml = "0.8"
+serde = { version = "1.0", features = ["derive"] }
+dirs-next = "2.0"
+
+# Text rendering
+fontdue = "0.9"
+
+# Session detection
+walkdir = "2.5"
+freedesktop_entry_parser = "1.3"
+
+# Utilities
+log = "0.4"
+env_logger = "0.11"
+clap = { version = "4.5", features = ["derive"] }
+thiserror = "1.0"
+rand = "0.8"
+zeroize = "1.9.2"
+bytemuck = "1.25.2"
+pollster = "1.0.3"
+chrono = "0.4.45"
+libc = "0.2.191"
