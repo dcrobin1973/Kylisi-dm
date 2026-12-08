@@ -1,0 +1,26 @@
+# KyLisi-DM Configuration
+
+[general]
+user_mode = "single"
+default_user = ""
+auto_login = false
+
+[sessions]
+default = "Hyprland"
+
+[visuals]
+background = "effect"
+effect = "particles"
+color = "#1a1a2e"
+transition_seconds = 30
+
+[ui]
+show_clock = true
+clock_format = "%H:%M"
+show_date = true
+date_format = "%A, %B %d"
+font = "Inter"
+accent_color = "#7c3aed"
+
+[advanced]
+session_dirs = ["/usr/share/wayland-sessions", "/usr/share/xsessions"]

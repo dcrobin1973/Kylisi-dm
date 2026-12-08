@@ -1,0 +1,15 @@
+# /etc/greetd/config.toml
+# KyLisi-DM greetd configuration
+
+[terminal]
+# The VT to run on. Can be "next" or a number
+vt = 1
+
+[default_session]
+# Command to run when starting the greeter
+# cage -s runs in single-application mode
+command = "cage -s -- kylisi-dm"
+
+# User to run the greeter as
+# Create with: useradd -r -s /usr/bin/nologin greeter
+user = "greeter"
